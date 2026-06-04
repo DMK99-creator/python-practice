@@ -1,0 +1,7 @@
+#INPUT()
+name = input("Enter your Name:")
+country = input("Enter your Country:")
+language = input("Which Language you want to learn:")
+print("My name is",name, "I am from",country)
+print(name, "wants to learn", language, "and, He is from", country)
+print(name, "wants to become an", language, "language expert\n",name, "- A", language, "expert", "from",country)
